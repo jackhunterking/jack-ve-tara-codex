@@ -65,9 +65,9 @@ Never publish without both gates. Never handle passwords or CAPTCHAs — if a lo
 
 **Platform-specific rules.**
 - **YouTube:** two titles (1 hook w/ optional emoji; 2 keyword-first, max ~60 chars) + description (restate the question, 1–2 context lines, then vertical link block for YouTube/Instagram/LinkedIn, then 4–6 hashtags). No CTA.
-- **Instagram:** caption in a code block, no hashtags, no end question, no CTA; open with a scene or "sen"; ❌ list allowed for risks; end on a reframe.
+- **Instagram:** caption in a code block, ends with the fixed hashtag set (see instagram.md), no end question, no CTA; open with a scene or "sen"; ❌ list allowed for risks; end on a reframe.
 - **LinkedIn:** hook line, 1–2 setup lines, body insight, one takeaway; calmer; no English sign-off; no CTA.
-- **Facebook:** mirror the Instagram caption, slightly fuller sentences ok; no hashtags, no CTA.
+- **Facebook:** mirror the Instagram caption, slightly fuller sentences ok; ends with the fixed hashtag set (see facebook.md), no CTA.
 - **TikTok:** compressed Instagram energy; shorter caption; 3–5 hashtags allowed; no CTA.
 - **Threads:** caption in a code block; casual/text-first, first line does the work; usually one post (short 2–3 post thread only if needed, first post stands alone); ❌ list ok; no hashtags or one topic tag max; may end on one soft genuine question; ~500 char/post.
 - **X:** caption in a code block; 280 char/post, hook-first, first post stands alone; optional 2–4 post thread; 0–2 hashtags only if they fit; no CTA.
